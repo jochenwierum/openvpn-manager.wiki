@@ -7,9 +7,9 @@ OpenVPN Manager is a graphical user interface (GUI) for the [OpenVPN](http://www
 
 ## More infos
 
-* [Examples]
-* [Screenshots]
-* [Contact]
+* [Examples](Examples)
+* [Screenshots](Screenshots)
+* [Contact](Contact)
 
 ## Features
 
