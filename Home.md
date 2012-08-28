@@ -42,4 +42,3 @@ feel free to contact me.
 
 * Support more of OpenVPN's features.
 * It would be great to get this program working with mono.
-* An installer is missing.
