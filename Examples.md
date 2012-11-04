@@ -1,3 +1,4 @@
 # Examples
 
-* [Controlling a Service](examples-service)
+* [Using the OpenVPNManager Service](OpenVPNManagerService)
+* [Controlling a native OpenVPN Service](examples-service)
