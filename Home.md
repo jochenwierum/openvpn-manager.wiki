@@ -13,7 +13,7 @@ OpenVPN Manager is a graphical user interface (GUI) for the [OpenVPN](http://www
 
 ## Downloads
 
-Download compiled versions at the [download page](https://github.com/jochenwierum/openvpn-manager/downloads) or access (and fork!) the [GitHub project](https://github.com/jochenwierum/openvpn-manager).
+Download compiled versions at the [download page](http://openvpn.jowisoftware.de/downloads/) or access (and fork!) the [GitHub project](https://github.com/jochenwierum/openvpn-manager).
 
 ## Features
 
