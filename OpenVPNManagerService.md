@@ -8,7 +8,7 @@ The OpenVPN Manager Service is included in the OpenVPN Manager. To install it, o
 
     openvpnmanager.exe -install
 
-The service will look up all OpenVPN config files in ```%APPDIR%\config``` (%APPDIR% is the place where OpenVPN Manager was installed to). All files ending with ```.ovpn``` will be treaded as service files. The settings window also shows the full path name.
+The service will look up all OpenVPN config files in ```%APPDIR%\config``` (%APPDIR% is the place where OpenVPN Manager was installed to). All files ending with ```.ovpn``` will be treated as service files. The settings window also shows the full path name.
 
 Similar to the OpenVPN Server, the config must include the following lines so that the OpenVPN Manager can use the management interface.
 
