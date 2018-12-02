@@ -4,7 +4,7 @@
 
 This is the website of the OpenVPN Manager project.
 
-OpenVPN Manager is a graphical user interface (GUI) for the [OpenVPN](http://www.openvpn.net/) [Management Interface](http://openvpn.net/index.php/open-source/documentation/miscellaneous/79-management-interface.html) to control OpenVPN. It's goal is to be powerful but simple. It startet at a little project for personal use only. Feel free to contribute patches or ideas or to test the implementation which is available so far. Report Bugs by using the "Issues" button above. For instructions how to download OpenVPN Manager see the [Download page](https://github.com/jochenwierum/openvpn-manager/downloads).
+OpenVPN Manager is a graphical user interface (GUI) for the [OpenVPN](http://www.openvpn.net/) [Management Interface](http://openvpn.net/index.php/open-source/documentation/miscellaneous/79-management-interface.html) to control OpenVPN. It's goal is to be powerful but simple. It startet at a little project for personal use only. Feel free to contribute patches or ideas or to test the implementation which is available so far. Report Bugs by using the "Issues" button above.
 
 ## More Information
 
@@ -14,7 +14,7 @@ OpenVPN Manager is a graphical user interface (GUI) for the [OpenVPN](http://www
 
 ## Downloads
 
-Download compiled versions at the [download page](https://github.com/jochenwierum/openvpn-manager/downloads) or access (and fork!) the [GitHub project](https://github.com/jochenwierum/openvpn-manager).
+Download compiled versions at the [download page](http://openvpn.jowisoftware.de/downloads/) or access (and fork!) the [GitHub project](https://github.com/jochenwierum/openvpn-manager).
 
 ## Features
 
